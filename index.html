@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz Développeur - Testez vos connaissances</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div id="home-screen" class="screen active">
+            <div class="welcome-content">
+                <h1 class="title">🚀 Quiz Développeur</h1>
+                <p class="subtitle">Testez vos connaissances en programmation</p>
+                <div class="stats-display" id="best-score-display"></div>
+                <button id="start-btn" class="btn btn-primary">Commencer le Quiz</button>
+            </div>
+        </div>
+
+        <div id="quiz-screen" class="screen">
+            <div class="quiz-header">
+                <div class="progress-bar">
+                    <div id="progress" class="progress-fill"></div>
+                </div>
+                <div class="quiz-info">
+                    <span id="question-count">Question 1/10</span>
+                    <span id="timer" class="timer">⏱️ 30s</span>
+                </div>
+            </div>
+
+            <div class="quiz-content">
+                <h2 id="question-text" class="question"></h2>
+                <div id="answers-container" class="answers"></div>
+            </div>
+
+            <div id="feedback" class="feedback hidden">
+                <p id="feedback-text"></p>
+            </div>
+        </div>
+
+        <div id="results-screen" class="screen">
+            <div class="results-content">
+                <h2 class="results-title">Quiz Terminé ! 🎉</h2>
+                <div class="score-display">
+                    <div class="score-circle">
+                        <span id="final-score">0</span>
+                        <span class="score-total">/10</span>
+                    </div>
+                </div>
+                <p id="result-message" class="result-message"></p>
+                <div class="result-stats">
+                    <div class="stat-item">
+                        <span class="stat-label">Bonnes réponses</span>
+                        <span id="correct-answers" class="stat-value">0</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-label">Mauvaises réponses</span>
+                        <span id="wrong-answers" class="stat-value">0</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-label">Précision</span>
+                        <span id="accuracy" class="stat-value">0%</span>
+                    </div>
+                </div>
+                <button id="restart-btn" class="btn btn-primary">Recommencer</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
