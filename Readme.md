@@ -250,21 +250,3 @@ Les contributions sont les bienvenues ! Pour contribuer :
 ## 📄 Licence
 
 Ce projet est sous licence MIT. Voir le fichier `LICENSE` pour plus de détails.
-
-## 👨‍💻 Auteur
-
-Créé avec ❤️ pour la communauté des développeurs
-
-## 🙏 Remerciements
-
-- Design inspiré par les tendances UI/UX modernes
-- Questions adaptées aux niveaux débutant à intermédiaire
-- Merci à la communauté open source
-
----
-
-⭐ **N'oubliez pas de mettre une étoile si ce projet vous a été utile !**
-
-🐛 **Trouvé un bug ?** Ouvrez une issue sur GitHub
-
-💬 **Des questions ?** N'hésitez pas à me contacter
